@@ -1,0 +1,37 @@
+{
+  "empty_seats_between_groups": 1,
+  "rows": [
+    {
+      "row": "A",
+      "seats": 10,
+      "keep_empty": [
+        5
+      ]
+    },
+    {
+      "row": "B",
+      "seats": 6,
+      "keep_empty": [
+        2
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group": "Orion",
+      "people": 4
+    },
+    {
+      "group": "Vega",
+      "people": 3
+    },
+    {
+      "group": "Polaris",
+      "people": 4
+    },
+    {
+      "group": "Sirius",
+      "people": 2
+    }
+  ]
+}
